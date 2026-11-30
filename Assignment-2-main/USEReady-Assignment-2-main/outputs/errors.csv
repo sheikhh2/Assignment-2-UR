@@ -1,0 +1,10 @@
+Date_Time,Actual_Load_Type,Predicted_Load_Type,Correct
+2018-12-01 09:15:00,Medium_Load,Light_Load,False
+2018-12-01 22:45:00,Maximum_Load,Light_Load,False
+2018-12-01 23:00:00,Maximum_Load,Light_Load,False
+2018-12-29 11:15:00,Light_Load,Maximum_Load,False
+2018-12-29 11:30:00,Light_Load,Maximum_Load,False
+2018-12-29 11:45:00,Light_Load,Maximum_Load,False
+2018-12-29 12:00:00,Light_Load,Maximum_Load,False
+2018-12-29 12:15:00,Light_Load,Medium_Load,False
+2018-12-29 12:30:00,Light_Load,Medium_Load,False

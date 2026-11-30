@@ -1,0 +1,45 @@
+
+Walk-forward CV (mean of Sep/Oct/Nov):
+                                                  accuracy  f1_macro
+model                                                              
+Causal HGB (lr .03, 15 leaves)                     0.9984    0.9981
+Context HGB (uses same-day future; upper bound)    0.9979    0.9975
+Causal HGB (balanced classes)                      0.9977    0.9971
+Causal HGB (lr .06, 31 leaves)                     0.9965    0.9961
+Causal RandomForest                                0.9731    0.9641
+Row only (HGB, calendar + current sensors)         0.9525    0.9526
+Schedule only (HGB, calendar features)             0.9417    0.9408
+Causal LogisticRegression                          0.8218    0.7744
+Majority class                                     0.5066    0.2239
+
+Selected model: Causal HGB (lr .03, 15 leaves)
+
+Test month 2018-12 comparison:
+                                                  accuracy  ...  f1_weighted
+model                                                      ...             
+Context HGB (uses same-day future; upper bound)    0.9990  ...       0.9990
+Causal HGB (balanced classes)                      0.9976  ...       0.9976
+Causal HGB (lr .03, 15 leaves)                     0.9970  ...       0.9970
+Causal HGB (lr .06, 31 leaves)                     0.9970  ...       0.9970
+Row only (HGB, calendar + current sensors)         0.9587  ...       0.9586
+Causal RandomForest                                0.9550  ...       0.9539
+First attempt (RF, raw columns incl. month/day)    0.9173  ...       0.9192
+Schedule only (HGB, calendar features)             0.8871  ...       0.8879
+Causal LogisticRegression                          0.7440  ...       0.7335
+Majority class                                     0.5860  ...       0.4331
+
+[10 rows x 5 columns]
+
+FINAL MODEL (Causal HGB (lr .03, 15 leaves)) on 2018-12:
+               precision    recall  f1-score   support
+
+  Light_Load     0.9983    0.9966    0.9974      1744
+ Medium_Load     0.9972    0.9986    0.9979       704
+Maximum_Load     0.9925    0.9962    0.9943       528
+
+    accuracy                         0.9970      2976
+   macro avg     0.9960    0.9971    0.9965      2976
+weighted avg     0.9970    0.9970    0.9970      2976
+
+
+Saved outputs to /Users/mohamedkajanawaz/Downloads/USEReady-Assignment-2-main/outputs

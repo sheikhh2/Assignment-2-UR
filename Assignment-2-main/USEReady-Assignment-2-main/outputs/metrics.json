@@ -1,0 +1,32 @@
+{
+  "test_month": "2018-12",
+  "selected_model": "Causal HGB (lr .03, 15 leaves)",
+  "train_rows": 32064,
+  "test_rows": 2976,
+  "accuracy": 0.9969758064516129,
+  "precision_macro": 0.9959642677132475,
+  "recall_macro": 0.9971170998980631,
+  "f1_macro": 0.996539085486076,
+  "f1_weighted": 0.9969767681175057,
+  "errors": 9,
+  "per_class": {
+    "Light_Load": {
+      "precision": 0.9982768523836876,
+      "recall": 0.9965596330275229,
+      "f1-score": 0.9974175035868006,
+      "support": 1744.0
+    },
+    "Medium_Load": {
+      "precision": 0.9971631205673759,
+      "recall": 0.9985795454545454,
+      "f1-score": 0.9978708303761533,
+      "support": 704.0
+    },
+    "Maximum_Load": {
+      "precision": 0.9924528301886792,
+      "recall": 0.9962121212121212,
+      "f1-score": 0.994328922495274,
+      "support": 528.0
+    }
+  }
+}

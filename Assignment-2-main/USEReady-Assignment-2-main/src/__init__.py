@@ -1,0 +1,1 @@
+"""Power system load type prediction package."""
